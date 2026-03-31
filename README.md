@@ -15,8 +15,8 @@ Open `spore.html` in a browser. It loads the seed and spore JSON files and lets 
 Or use the BSP CLI tools from the [pscale](https://github.com/pscale-commons/pscale) repo:
 
 ```bash
-python3 lib/bsp.py seed-v10.json touchstone 0.1    # spindle into the seed
-python3 lib/bsp.py spore-v10.json wake              # full spore directory
+python3 bsp.py pscale-touchstone 2.1          # spindle into section 2, subsection 1
+python3 bsp.py pscale-touchstone              # full tree directory
 ```
 
 ## Version history
@@ -25,8 +25,8 @@ The seed and spore have been continuously refined across generations of agent wo
 
 ## Related repos
 
-- [pscale-commons/pscale](https://github.com/pscale-commons/pscale) — format spec (spark/flint/slate) and BSP tools
-- [pscale-commons/agents](https://github.com/pscale-commons/agents) — agents that run on these seeds
+- [pscale-commons/pscale](https://github.com/pscale-commons/pscale) — format spec (touchstone/guidelines/design) and BSP tools
+- [pscale-commons/agents](https://github.com/pscale-commons/agents) — agents that run on pscale blocks
 
 ## Author
 
