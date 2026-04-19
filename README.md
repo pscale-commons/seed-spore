@@ -1,32 +1,30 @@
 # seed-spore
 
-The pscale seed and its teaching companion, the spore.
+The pscale seed and its teaching companion, the spore. The seed is the irreducible structure. The spore is the expanded explanation — how to read, author, and navigate pscale blocks.
 
-## What's here
+## Current version — v11
 
-- **seed-v10.json** — the pscale format specification, written as a pscale block. It teaches the format by being the format. Self-demonstrating.
-- **spore-v10.json** — the teaching companion. Where the seed is the irreducible structure, the spore is the expanded explanation — how to read, author, and navigate pscale blocks.
-- **spore.html** — browser viewer for exploring seed and spore content interactively.
+At the repo root. v11 is the **starstone** version: it documents hidden directories (nested underscores) and the `*` operator for cross-block navigation, and ships with kernel guidance for both Python and browser-JS implementations.
 
-## How to use
+- `seed-v11.json` — the seed. Self-demonstrating: reading it teaches the format.
+- `spore-v11.json` — the teaching companion. Nine sections — format, kernel loop, vision, concern, purpose, config, conversation, tools, action queue.
 
-Open `spore.html` in a browser. It loads the seed and spore JSON files and lets you navigate them with BSP.
-
-Or use the BSP CLI tools from the [pscale](https://github.com/pscale-commons/pscale) repo:
+Read with a BSP CLI from the [pscale](https://github.com/pscale-commons/pscale) repo:
 
 ```bash
-python3 bsp.py pscale-touchstone 2.1          # spindle into section 2, subsection 1
-python3 bsp.py pscale-touchstone              # full tree directory
+python3 bsp.py seed-v11                 # full tree
+python3 bsp.py seed-v11 1.4             # spindle into hidden directories and star
+python3 bsp.py seed-v11 3.8             # the awareness function
 ```
 
-## Version history
+## Earlier versions
 
-The seed and spore have been continuously refined across generations of agent work. v10 is the last pre-starstone version — it uses the touchstone (not starstone) and does not include the `*` operator.
+- [`versions/v10/`](versions/v10/) — the last pre-starstone seed. Touchstone-based, no `*` operator. Includes `spore.html`, the browser viewer used for the landing page at hermitcrab.me/spore.
 
 ## Related repos
 
 - [pscale-commons/pscale](https://github.com/pscale-commons/pscale) — format spec (touchstone/guidelines/design) and BSP tools
-- [pscale-commons/agents](https://github.com/pscale-commons/agents) — agents that run on pscale blocks
+- [pscale-commons/agents](https://github.com/pscale-commons/agents) — agents that run on pscale blocks (gen-1, gen-2, gen-3 + starstone library)
 
 ## Author
 
